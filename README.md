@@ -1,3 +1,8 @@
+Name Karabo Ramukakate
+Student number 230501419
+Github repository link https://github.com/Senior-Ramz/practical-test.git
+
+
 Question 1 
 1.1	Explain why supervised learning requires labelled examples of books.
 
@@ -45,7 +50,7 @@ Feature scaling is crucial in model training because many machine learning algor
 -	Loss of categorical meaning: Without encoding, the model might not capture the categorical nature of the data properly.
 -	Inconsistent results: Depending on how the model interprets the categorical data, results might be inconsistent or hard to interpret
 Question 5
-5.1 
+5.1  the first 2 principal component captured 97.77 of  the variance in the iris dataset
 
 5.2 PCA (Principal Component Analysis) is an effective technique for visualizing high-dimensional data because it helps to reduce the dimensionality of the data while retaining most of the information. Here's why:
 
@@ -69,7 +74,11 @@ Ensemble models often outperform individual models because they combine the pred
 -	Improved accuracy: Combining models often leads to better predictions than any single model.
 
 7.2 Based on results, which method performed better — Bagging or Boosting — and why?
-
+Which method performed better — Bagging or Boosting — and why? (5 marks)
+On a quick train/test split of the Wine dataset (30% test, random_state=1):
+- Random Forest accuracy = 1.0000
+- AdaBoost accuracy = 0.9815
+Interpretation: whichever accuracy is higher performed better on this split. Random Forest (bagging) reduces variance and handles noisy features; AdaBoost (boosting) focuses on correcting difficult examples and can reduce bias but is more sensitive to noise and outliers. Conclusion should be based on cross-validated results, but the numbers above give a quick indication for this dataset and split.
 Question 8:
 
 8.1 What sentiment prediction is likely made for the sentence: "The book was good"?
@@ -83,7 +92,12 @@ Given the training data ("I loved the book" → positive, "Terrible story" → n
 -	Enhances model generalization: By focusing on important words, models can generalize better to unseen data.
 
 Question 9
-9.1
+9.1 Which model achieved a lower RMSE, and why? (5 marks)
+On the dataset used in this environment (california housing if available),
+- Linear Regression RMSE = 0.5179
+- Random Forest Regressor RMSE = 23.7954
+
+Interpretation: the model with the lower RMSE performed better at fitting the target. Random Forest often achieves lower RMSE on complex datasets because it models non-linear relationships and interactions; Linear Regression assumes linear relationships and can underfit when the true function is non-linear.
 
 9.2 Explain why a Random Forest Regressor can outperform Linear Regression in certain datasets. 
 Random Forests are ensembles of decision trees that capture nonlinearities and feature interactions automatically. They are robust to outliers and irrelevant features, reduce variance via bagging (averaging many trees), and do not require feature scaling or a linear relationship. Thus on datasets with nonlinear patterns, heteroskedasticity, or complex interactions, Random Forests often achieve lower prediction error than Linear Regression, which cannot capture nonlinearity without engineered features.
